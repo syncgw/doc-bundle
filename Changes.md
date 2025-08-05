@@ -1,3 +1,9 @@
+## Version 9.19.87 published on 2025-08-05 ##
+* Fixed bug in .htaccess files
+* Fixed bug in trace download
+* Upload of trace data disabled
+* Fixed bug in recurring event exeption
+
 ## Version 9.19.86 published on 2024-05-05 ##
 * Fixed: Bug in core--bundle\Lock.php when error message is not set properly
 * Fixed: SQL-Error message not shown in myswl-bundle/Handler.php:442 and 447

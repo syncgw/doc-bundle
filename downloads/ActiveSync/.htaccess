@@ -4,10 +4,11 @@
 #	
 #	@package	sync*gw
 #	@subpackage	ActiveSync
-#	@copyright	(c) 2008 - 2023 Florian Daeumling, Germany. All right reserved
+#	@copyright	(c) 2008 - 2025 Florian Daeumling, Germany. All right reserved
 # 	@license 	LGPL-3.0-or-later
 #
 <IfModule mod_rewrite.c>
+	RewriteEngine On
 	RewriteRule ^Microsoft\-Server\-ActiveSync$ 			sync.php [NC]
 	RewriteRule ^Microsoft\-Server\-ActiveSync/$ 			sync.php [NC]
 	RewriteRule ^[a|A]utodiscover/[a|A]utodiscover.xml$ 	sync.php [NC]
