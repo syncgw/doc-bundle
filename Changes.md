@@ -1,3 +1,8 @@
+## Version 9.19.88 published on 2026-01-01 ##
+* Fixed PHP 8.4 incompatibilities
+* Enabled RoundCube 1.7 integration of new document_root public_html directory
+* Bug in RoundCube Handler fixed (file_include_path)
+
 ## Version 9.19.87 published on 2025-08-05 ##
 * Fixed bug in .htaccess files
 * Fixed bug in trace download

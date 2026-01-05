@@ -25,12 +25,12 @@ if (isset($_GET['CheckLock'])) {
  *
  *	@package	sync*gw
  *	@subpackage	Core
- *	@copyright	(c) 2008 - 2023 Florian Daeumling, Germany. All right reserved
+ *	@copyright	(c) 2008 - 2026 Florian Daeumling, Germany. All right reserved
  * 	@license 	LGPL-3.0-or-later
  *
  */
 
-echo '<pre>Version 9.07<br><br>';
+echo '<pre>Version 9.08<br><br>';
 
 #----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -40,10 +40,10 @@ $cgi = stripos($_SERVER['REQUEST_URI'], 'cgi');
 #----------------------------------------------------------------------------------------------------------------------------------------
 
 chk('PHP version');
-if (PHP_MAJOR_VERSION < 8 && PHP_MINOR_VERSION < 1)
+if (PHP_MAJOR_VERSION < 8 && PHP_MINOR_VERSION < 4)
 	err('Unsupported PHP version "'.phpversion().'"',
- 	 	'<strong>sync&bull;gw</strong> expects at least PHP 8.1 - your installation is incompatible',
- 	 	'Update to at least PHP version "8.1"');
+ 	 	'<strong>sync&bull;gw</strong> expects at least PHP 8.4 - your installation is incompatible',
+ 	 	'Update to at least PHP version "8.4"');
 else
 	ok();
 
