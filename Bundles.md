@@ -48,10 +48,6 @@ This data base handler includes the MySQL data base handler mentioned above. Add
 **sync•gw** requires an interface bundle to store and handle data during synchronization. 
 If you require any another interface bundle for which you're need a handler not listed here, you may either develop your own (for more information, please read our **Developer Guide** in our [download section](Downloads.md).
 
-## [EXPERIMENTAL: sync•gw mail-bundle](../mail-bundle/README.md) ###
-**sync•gw** requires an interface bundle to store and handle data during synchronization. 
-The purpose of this interface handler is to communicate to an **IMAP** and a **SMTP** handler. It is an "on top" interface to all other data base handler. Currently this interface handler is in development and I hope to offer it as soon as possible. Please aware, this interface handler does not turn **sync•gw** into a full blown **Exchange server**. It does not support only **MicroSoft Exchange** protocol. But it is able to synchronize mails from your mail server to client devices. It is included in **Developer Edition** only.
-
 ## [sync•gw webdav-bundle](../webdav-bundle/README.md) ##
 Protocoll bundle were used to handle the comunication with your device. 
 The included files enables support for [CalDav](http://en.wikipedia.org/wiki/CalDAV) and [CardDav](http://en.wikipedia.org/wiki/CardDAV) protocol. 
