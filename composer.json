@@ -1,32 +1,31 @@
 {
 	"name" : "syncgw/doc-bundle",
+	"type" : "syncgw-bundle",
 	"description" : "sync*gw documentation bundle.",
-	"license" : "LGPL-3.0-or-later",
+	"homepage" : "https://github.com/syncgw/doc-bundle",
+	"license" : "https://www.gnu.org/licenses/gpl-3.0.en.html",
 	"repositories" : [{
 			"type" : "composer",
 			"url" : "https://repo.packagist.org"
 		}
 	],
-	"type" : "syncgw-bundle",
+	"keywords" : [
+		"syncgw",
+		"documentation"
+	],
 	"authors" : [{
 			"name" : "Florian Däumling",
-			"homepage" : "https://github.com/toteph42",
 			"role" : "Developer"
 		}
 	],
-	"homepage" : "https://github.com/syncgw/doc-bundle",
-	"support" : {
-		"issues" : "https://github.com/syncgw/syncgw/issues",
-		"source" : "https://github.com/syncgw/doc-bundle",
-		"docs" : "https://github.com/syncgw/doc-bundle"
-	},
 	"funding" : [{
 			"type" : "other",
 			"url" : "https://www.paypal.com/donate/?hosted_button_id=DS6VK49NAFHEQ"
 		}
 	],
-	"keywords" : [
-		"syncgw",
-		"documentation"
-	]
+	"support" : {
+		"issues" : "https://github.com/syncgw/syncgw/issues",
+		"docs" : "https://github.com/syncgw/doc-bundle",
+		"email" : "syncgw@wb28.de"
+	}
 }
